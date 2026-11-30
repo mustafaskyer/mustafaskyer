@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **3,934** |
+| GitHub-counted contributions | **3,946** |
 | Public commits | 561 |
-| Public pull requests opened | 99 |
+| Public pull requests opened | 100 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
-| Restricted/private contributions | 3,164 |
+| Restricted/private contributions | 3,175 |
 
-Last synced from GitHub: 2026-11-29.
+Last synced from GitHub: 2026-11-30.
 
 ### Recent public activity
 
+- 2026-11-29: Opened pull request [#219](https://github.com/rel-kit/relkit/pull/219) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-11-29: Starred [kserve/kserve](https://github.com/kserve/kserve).
+- 2026-11-28: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/094e59f30196090f483f46bde58bb231779a03ca...79300a75651692b687013dcc55e8ab63d3c4e469).
+- 2026-11-28: Created branch `release/v0.5.0` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 - 2026-11-28: Starred [lensjs/lens](https://github.com/lensjs/lens).
-- 2026-11-28: Merged pull request [#10](https://github.com/webmcp-agents/webmcp-agents/pull/10) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-11-28: Opened pull request [#10](https://github.com/webmcp-agents/webmcp-agents/pull/10) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-11-26: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [feat/observability-chat-theming-testing-tooling](https://github.com/webmcp-agents/webmcp-agents/compare/f45a8c55be8a2e6f231de79664c61a12545431e1...66a0d9a889f0ff7efd3334eaec8c18e135fad607).
-- 2026-11-28: Merged pull request [#9](https://github.com/webmcp-agents/webmcp-agents/pull/9) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
