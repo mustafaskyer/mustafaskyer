@@ -7,7 +7,7 @@
 I build fast web and mobile applications, experiment with agentic software, and keep reaching for tools that make systems simpler, safer, and easier to evolve.
 
 <p>
-<!-- GITHUB-FOLLOWERS:START --><a href="https://github.com/mustafaskyer"><img alt="GitHub followers" src="https://img.shields.io/badge/Follow-81-007ec6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=555555"></a><!-- GITHUB-FOLLOWERS:END -->
+<!-- GITHUB-FOLLOWERS:START --><a href="https://github.com/mustafaskyer"><img alt="GitHub followers" src="https://img.shields.io/badge/Follow-82-007ec6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=555555"></a><!-- GITHUB-FOLLOWERS:END -->
 <a href="https://github.com/mustafaskyer"><img alt="Riyadh" src="https://img.shields.io/badge/Riyadh-Saudi%20Arabia-0A7F62?style=for-the-badge"></a>
 </p>
 
@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **3,946** |
-| Public commits | 561 |
+| GitHub-counted contributions | **3,960** |
+| Public commits | 562 |
 | Public pull requests opened | 100 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
-| Restricted/private contributions | 3,175 |
+| Restricted/private contributions | 3,188 |
 
-Last synced from GitHub: 2026-11-30.
+Last synced from GitHub: 2026-12-01.
 
 ### Recent public activity
 
-- 2026-11-29: Opened pull request [#219](https://github.com/rel-kit/relkit/pull/219) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-11-29: Starred [kserve/kserve](https://github.com/kserve/kserve).
-- 2026-11-28: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/094e59f30196090f483f46bde58bb231779a03ca...79300a75651692b687013dcc55e8ab63d3c4e469).
-- 2026-11-28: Created branch `release/v0.5.0` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-11-28: Starred [lensjs/lens](https://github.com/lensjs/lens).
+- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/promote-agent-adapters](https://github.com/rel-kit/relkit/compare/84751fdcdaf29ea2082630885f63dfc5878fe736...0e960275b06c50dc213ed9186da8e07729e86c7d).
+- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/measure-core-and-promote-realtime](https://github.com/rel-kit/relkit/compare/5060286e353741d423216cdaad04d06f12d08d07...a44e2d7de2b07140de1c46c24dd9d2fb4425fdb6).
+- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/measure-core-and-promote-realtime](https://github.com/rel-kit/relkit/compare/61aa3f284943e9fd0759a56f3ba8c5864ecc9ff5...e3caeeeb745c73c3f82473ca78bc9d94e48347ce).
+- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/promote-agent-adapters](https://github.com/rel-kit/relkit/compare/eb515c2c3e17a49266fdd1243a45dd5eb3b83741...47d892851e666cc28721c8ad5de1b97d89817c44).
+- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/measure-core-and-promote-realtime](https://github.com/rel-kit/relkit/compare/e3caeeeb745c73c3f82473ca78bc9d94e48347ce...39e6970bc63ecd1800cce55334bac3f70d0f894d).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
