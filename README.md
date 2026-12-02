@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **3,960** |
-| Public commits | 562 |
-| Public pull requests opened | 100 |
+| GitHub-counted contributions | **3,965** |
+| Public commits | 563 |
+| Public pull requests opened | 102 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
-| Restricted/private contributions | 3,188 |
+| Restricted/private contributions | 3,190 |
 
-Last synced from GitHub: 2026-12-01.
+Last synced from GitHub: 2026-12-02.
 
 ### Recent public activity
 
-- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/promote-agent-adapters](https://github.com/rel-kit/relkit/compare/84751fdcdaf29ea2082630885f63dfc5878fe736...0e960275b06c50dc213ed9186da8e07729e86c7d).
-- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/measure-core-and-promote-realtime](https://github.com/rel-kit/relkit/compare/5060286e353741d423216cdaad04d06f12d08d07...a44e2d7de2b07140de1c46c24dd9d2fb4425fdb6).
-- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/measure-core-and-promote-realtime](https://github.com/rel-kit/relkit/compare/61aa3f284943e9fd0759a56f3ba8c5864ecc9ff5...e3caeeeb745c73c3f82473ca78bc9d94e48347ce).
-- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/promote-agent-adapters](https://github.com/rel-kit/relkit/compare/eb515c2c3e17a49266fdd1243a45dd5eb3b83741...47d892851e666cc28721c8ad5de1b97d89817c44).
-- 2026-11-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/measure-core-and-promote-realtime](https://github.com/rel-kit/relkit/compare/e3caeeeb745c73c3f82473ca78bc9d94e48347ce...39e6970bc63ecd1800cce55334bac3f70d0f894d).
+- 2026-12-02: Opened pull request [#225](https://github.com/rel-kit/relkit/pull/225) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-02: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/meet-1-0-criteria](https://github.com/rel-kit/relkit/compare/9e2a01fe1a67e24adbec3118d9f721e932f32321...617ddc758d11354d08547e44647613f827b04f5f).
+- 2026-12-01: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/promote-agent-adapters](https://github.com/rel-kit/relkit/compare/d3ae136b9954e0769c6bef21f7de9a69f98cff38...ac79f0bf23880c4f5bacc69637bc69cb5b22f45a).
+- 2026-12-02: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/meet-1-0-criteria](https://github.com/rel-kit/relkit/compare/2a8804bac6cd3ebdb8db71f881dca995075134fa...88f5ef264648eecc8f878fa9178dc46c23123c88).
+- 2026-12-01: Created branch `feat/meet-1-0-criteria` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
