@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **3,987** |
-| Public commits | 569 |
-| Public pull requests opened | 107 |
+| GitHub-counted contributions | **3,994** |
+| Public commits | 573 |
+| Public pull requests opened | 110 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,201 |
 
-Last synced from GitHub: 2026-12-03.
+Last synced from GitHub: 2026-12-04.
 
 ### Recent public activity
 
-- 2026-12-03: Opened pull request [#234](https://github.com/rel-kit/relkit/pull/234) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-03: Opened pull request [#233](https://github.com/rel-kit/relkit/pull/233) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-02: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/meet-1-0-criteria](https://github.com/rel-kit/relkit/compare/88f5ef264648eecc8f878fa9178dc46c23123c88...9e2a01fe1a67e24adbec3118d9f721e932f32321).
-- 2026-12-03: Starred [kaito-project/kaito](https://github.com/kaito-project/kaito).
-- 2026-12-02: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/meet-1-0-criteria](https://github.com/rel-kit/relkit/compare/7b054946030ceac7c3247374c6db98ce92020003...34a95ff72276fe204d5329c600164a84acdf61f6).
+- 2026-12-02: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/meet-1-0-criteria](https://github.com/rel-kit/relkit/compare/f81b4f18cd58e03d9270297f0e7957a53188bc91...57f907d785ea32c6d90448905da7e8f7409d0f53).
+- 2026-12-02: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/meet-1-0-criteria](https://github.com/rel-kit/relkit/compare/57f907d785ea32c6d90448905da7e8f7409d0f53...89eeb3169ad41d35e39e98a7b97e37851424410f).
+- 2026-12-03: Deleted branch `docs/roadmap-1-0-status` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-02: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/meet-1-0-criteria](https://github.com/rel-kit/relkit/compare/89eeb3169ad41d35e39e98a7b97e37851424410f...1c7e67b69c3bc617a5a030217ea15232c2205299).
+- 2026-12-02: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/meet-1-0-criteria](https://github.com/rel-kit/relkit/compare/1c7e67b69c3bc617a5a030217ea15232c2205299...0d715e63affe9e15a05134ff2825a32731ff2d21).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
