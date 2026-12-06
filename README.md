@@ -88,15 +88,15 @@ branch, fork, or private workspace.
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,201 |
 
-Last synced from GitHub: 2026-12-05.
+Last synced from GitHub: 2026-12-06.
 
 ### Recent public activity
 
-- 2026-12-05: Assigned pull request [#240](https://github.com/rel-kit/relkit/pull/240) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-05: Opened pull request [#240](https://github.com/rel-kit/relkit/pull/240) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-03: Created branch `fix/release-gate-later-nightly` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-03: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/ef4d59d2b2085205f700b7399d49b5f1dcf502a8...16482c7cfd26d2c5f10ed88b7fae460d92a6c364).
-- 2026-12-03: Deleted branch `fix/inspector-builder-memory` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-03: Deleted branch `fix/core-bugs` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-04: Deleted branch `dependabot/npm_and_yarn/openspec/changes/archive/2026-10-18-refine-application-skills-and-generated-projects/evidence/final-guidance/case01/app/npm_and_yarn-e5837cba74` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-04: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [dependabot/npm_and_yarn/openspec/changes/archive/2026-10-18-refine-application-skills-and-generated-projects/evidence/final-guidance/case01/app/npm_and_yarn-e5837cba74](https://github.com/rel-kit/relkit/compare/f1bfc434417ef9d11e3a6cd990c0bb3f18f8d9ea...943c1c55525aa52a097e6a92e7d9c484713bfa30).
+- 2026-12-04: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/3eb2fe4b843148d281632252ce2111305c7de5ad...72d8dc57d58f16bfe905e83e06332ef9bb8eb73e).
+- 2026-12-03: Created branch `fix/core-bugs` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
