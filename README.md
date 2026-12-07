@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **3,995** |
-| Public commits | 573 |
-| Public pull requests opened | 111 |
+| GitHub-counted contributions | **4,028** |
+| Public commits | 604 |
+| Public pull requests opened | 115 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
-| Restricted/private contributions | 3,201 |
+| Restricted/private contributions | 3,199 |
 
-Last synced from GitHub: 2026-12-06.
+Last synced from GitHub: 2026-12-07.
 
 ### Recent public activity
 
-- 2026-12-03: Deleted branch `fix/core-bugs` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-04: Deleted branch `dependabot/npm_and_yarn/openspec/changes/archive/2026-10-18-refine-application-skills-and-generated-projects/evidence/final-guidance/case01/app/npm_and_yarn-e5837cba74` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-04: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [dependabot/npm_and_yarn/openspec/changes/archive/2026-10-18-refine-application-skills-and-generated-projects/evidence/final-guidance/case01/app/npm_and_yarn-e5837cba74](https://github.com/rel-kit/relkit/compare/f1bfc434417ef9d11e3a6cd990c0bb3f18f8d9ea...943c1c55525aa52a097e6a92e7d9c484713bfa30).
-- 2026-12-04: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/3eb2fe4b843148d281632252ce2111305c7de5ad...72d8dc57d58f16bfe905e83e06332ef9bb8eb73e).
-- 2026-12-03: Created branch `fix/core-bugs` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-06: Created branch `release/v0.6.0` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-06: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/4bea18fa03ba11bdcc3d9cd9efd971a80bd65c58...c1dc2f57bf1629c1be6f824b3dbabbd936351d51).
+- 2026-12-06: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/c1dc2f57bf1629c1be6f824b3dbabbd936351d51...d281f1421cdac6dde72a8c259b173e06e30411fd).
+- 2026-12-06: Created branch `chore/release-script-npm-2fa-and-pr-landing` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-06: Created branch `fix/humain-groq-review` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
