@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,028** |
-| Public commits | 604 |
-| Public pull requests opened | 115 |
+| GitHub-counted contributions | **4,034** |
+| Public commits | 609 |
+| Public pull requests opened | 116 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,199 |
 
-Last synced from GitHub: 2026-12-07.
+Last synced from GitHub: 2026-12-08.
 
 ### Recent public activity
 
-- 2026-12-06: Created branch `release/v0.6.0` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-06: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/4bea18fa03ba11bdcc3d9cd9efd971a80bd65c58...c1dc2f57bf1629c1be6f824b3dbabbd936351d51).
-- 2026-12-06: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/c1dc2f57bf1629c1be6f824b3dbabbd936351d51...d281f1421cdac6dde72a8c259b173e06e30411fd).
-- 2026-12-06: Created branch `chore/release-script-npm-2fa-and-pr-landing` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-06: Created branch `fix/humain-groq-review` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-07: Deleted branch `feat/docker-only-deploy-and-local-defaults` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-08: Merged pull request [#244](https://github.com/rel-kit/relkit/pull/244) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-08: Starred [J-Tech-sa/J-Decision](https://github.com/J-Tech-sa/J-Decision).
+- 2026-12-08: Starred [shadcn-labs/shadcn-effect](https://github.com/shadcn-labs/shadcn-effect).
+- 2026-12-08: Opened pull request [#244](https://github.com/rel-kit/relkit/pull/244) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
