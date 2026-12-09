@@ -88,15 +88,15 @@ branch, fork, or private workspace.
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,199 |
 
-Last synced from GitHub: 2026-12-08.
+Last synced from GitHub: 2026-12-09.
 
 ### Recent public activity
 
+- 2026-12-08: Deleted branch `metrics/refresh` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-08: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [metrics/refresh](https://github.com/rel-kit/relkit/compare/68569a3a86a00eab799371f6ae8626e08cffc7d0...dc497fea9e14da420ab3966a69d1de757ebbc715).
+- 2026-12-08: Deleted branch `fix/creation-canary-services` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-08: Created branch `fix/creation-canary-services` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 - 2026-12-07: Deleted branch `feat/docker-only-deploy-and-local-defaults` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-08: Merged pull request [#244](https://github.com/rel-kit/relkit/pull/244) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-08: Starred [J-Tech-sa/J-Decision](https://github.com/J-Tech-sa/J-Decision).
-- 2026-12-08: Starred [shadcn-labs/shadcn-effect](https://github.com/shadcn-labs/shadcn-effect).
-- 2026-12-08: Opened pull request [#244](https://github.com/rel-kit/relkit/pull/244) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
