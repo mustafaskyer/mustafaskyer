@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,034** |
-| Public commits | 609 |
-| Public pull requests opened | 116 |
+| GitHub-counted contributions | **4,040** |
+| Public commits | 611 |
+| Public pull requests opened | 120 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,199 |
 
-Last synced from GitHub: 2026-12-09.
+Last synced from GitHub: 2026-12-10.
 
 ### Recent public activity
 
-- 2026-12-08: Deleted branch `metrics/refresh` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-08: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [metrics/refresh](https://github.com/rel-kit/relkit/compare/68569a3a86a00eab799371f6ae8626e08cffc7d0...dc497fea9e14da420ab3966a69d1de757ebbc715).
-- 2026-12-08: Deleted branch `fix/creation-canary-services` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-08: Created branch `fix/creation-canary-services` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-07: Deleted branch `feat/docker-only-deploy-and-local-defaults` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-10: Opened pull request [#253](https://github.com/rel-kit/relkit/pull/253) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-10: Merged pull request [#251](https://github.com/rel-kit/relkit/pull/251) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-10: Opened pull request [#251](https://github.com/rel-kit/relkit/pull/251) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-10: Merged pull request [#249](https://github.com/rel-kit/relkit/pull/249) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-10: Opened pull request [#249](https://github.com/rel-kit/relkit/pull/249) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
