@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,040** |
-| Public commits | 611 |
-| Public pull requests opened | 120 |
+| GitHub-counted contributions | **4,058** |
+| Public commits | 626 |
+| Public pull requests opened | 123 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,199 |
 
-Last synced from GitHub: 2026-12-10.
+Last synced from GitHub: 2026-12-11.
 
 ### Recent public activity
 
-- 2026-12-10: Opened pull request [#253](https://github.com/rel-kit/relkit/pull/253) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-10: Merged pull request [#251](https://github.com/rel-kit/relkit/pull/251) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-10: Opened pull request [#251](https://github.com/rel-kit/relkit/pull/251) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-10: Merged pull request [#249](https://github.com/rel-kit/relkit/pull/249) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-10: Opened pull request [#249](https://github.com/rel-kit/relkit/pull/249) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-11: Starred [estree/estree](https://github.com/estree/estree).
+- 2026-12-10: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/a3a3742140ba857cac6e530b48e9086bd28da320...ed28b8ca2f54394d3351202f241aae82855d12a9).
+- 2026-12-10: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/1de0481882b183416e4f92b663b9fe72f85feab4...a3a3742140ba857cac6e530b48e9086bd28da320).
+- 2026-12-10: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/stabilize-database-and-release-1-0](https://github.com/rel-kit/relkit/compare/ec6bc4052dd34c35c93f58be1686708cc46efc60...1640463ae1239aec7dea895f116e53810da542e2).
+- 2026-12-10: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [docs/revamp](https://github.com/rel-kit/relkit/compare/5742cb329c755b12095d45af6c88b4313ca045de...b95711af493f5658c8b9e0c8f8d95310ea99bee4).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
