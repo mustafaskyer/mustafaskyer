@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,058** |
-| Public commits | 626 |
-| Public pull requests opened | 123 |
+| GitHub-counted contributions | **4,066** |
+| Public commits | 630 |
+| Public pull requests opened | 127 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
-| Restricted/private contributions | 3,199 |
+| Restricted/private contributions | 3,197 |
 
-Last synced from GitHub: 2026-12-11.
+Last synced from GitHub: 2026-12-12.
 
 ### Recent public activity
 
-- 2026-12-11: Starred [estree/estree](https://github.com/estree/estree).
-- 2026-12-10: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/a3a3742140ba857cac6e530b48e9086bd28da320...ed28b8ca2f54394d3351202f241aae82855d12a9).
-- 2026-12-10: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/1de0481882b183416e4f92b663b9fe72f85feab4...a3a3742140ba857cac6e530b48e9086bd28da320).
-- 2026-12-10: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/stabilize-database-and-release-1-0](https://github.com/rel-kit/relkit/compare/ec6bc4052dd34c35c93f58be1686708cc46efc60...1640463ae1239aec7dea895f116e53810da542e2).
-- 2026-12-10: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [docs/revamp](https://github.com/rel-kit/relkit/compare/5742cb329c755b12095d45af6c88b4313ca045de...b95711af493f5658c8b9e0c8f8d95310ea99bee4).
+- 2026-12-10: Created branch `fix/changeset-filler-word` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-10: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/release-1-0](https://github.com/rel-kit/relkit/compare/3c3623beb7d8ea47094a6cd13d93dac909dd3d8b...685db6f30911b652d04fcda934819c055decf524).
+- 2026-12-12: Merged pull request [#18](https://github.com/webmcp-agents/webmcp-agents/pull/18) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-12: Opened pull request [#18](https://github.com/webmcp-agents/webmcp-agents/pull/18) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-12: Merged pull request [#17](https://github.com/webmcp-agents/webmcp-agents/pull/17) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
