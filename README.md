@@ -7,7 +7,7 @@
 I build fast web and mobile applications, experiment with agentic software, and keep reaching for tools that make systems simpler, safer, and easier to evolve.
 
 <p>
-<!-- GITHUB-FOLLOWERS:START --><a href="https://github.com/mustafaskyer"><img alt="GitHub followers" src="https://img.shields.io/badge/Follow-81-007ec6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=555555"></a><!-- GITHUB-FOLLOWERS:END -->
+<!-- GITHUB-FOLLOWERS:START --><a href="https://github.com/mustafaskyer"><img alt="GitHub followers" src="https://img.shields.io/badge/Follow-80-007ec6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=555555"></a><!-- GITHUB-FOLLOWERS:END -->
 <a href="https://github.com/mustafaskyer"><img alt="Riyadh" src="https://img.shields.io/badge/Riyadh-Saudi%20Arabia-0A7F62?style=for-the-badge"></a>
 </p>
 
@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,080** |
-| Public commits | 640 |
-| Public pull requests opened | 131 |
+| GitHub-counted contributions | **4,124** |
+| Public commits | 684 |
+| Public pull requests opened | 132 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
-| Restricted/private contributions | 3,197 |
+| Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-13.
+Last synced from GitHub: 2026-12-14.
 
 ### Recent public activity
 
-- 2026-12-12: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/add-emails-and-pdfs](https://github.com/rel-kit/relkit/compare/6e9786695eba82c289dff7fcf518e5d33ce8a7f2...2a6e0a1e65341731fb7899085cc855d062fd2d4a).
-- 2026-12-13: Opened pull request [#21](https://github.com/webmcp-agents/webmcp-agents/pull/21) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-12: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [feat/add-emails-and-pdfs](https://github.com/rel-kit/relkit/compare/3dc92395021b9c001d5e82d2239d16e32b21ce06...3ee0a1d4c2e23cf2270c49c1f6c4cb7b5aee740b).
-- 2026-12-12: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [fix/realtime-voice-and-composer](https://github.com/webmcp-agents/webmcp-agents/compare/fb353abf3d29eb7492a790d43f0286537b6b75c9...545cf60eae60bebb94399569ead728d42ecf2940).
-- 2026-12-12: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [fix/realtime-voice-and-composer](https://github.com/webmcp-agents/webmcp-agents/compare/b2e3fba1c5f2253a829674a78963e51cc24d6f38...fb353abf3d29eb7492a790d43f0286537b6b75c9).
+- 2026-12-13: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/dbc8f7b6d84d6c18d2da07907023cccb0abc30de...fd2a664d9755e9f76542c6d631f894fc5a704c2a).
+- 2026-12-13: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/a2391ead2785c06e2af067817260bd5f916863dd...dbc8f7b6d84d6c18d2da07907023cccb0abc30de).
+- 2026-12-12: Deleted branch `feat/review-points` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-14: Merged pull request [#22](https://github.com/webmcp-agents/webmcp-agents/pull/22) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-14: Opened pull request [#22](https://github.com/webmcp-agents/webmcp-agents/pull/22) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
