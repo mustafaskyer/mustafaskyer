@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,124** |
-| Public commits | 684 |
-| Public pull requests opened | 132 |
+| GitHub-counted contributions | **4,163** |
+| Public commits | 713 |
+| Public pull requests opened | 142 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-14.
+Last synced from GitHub: 2026-12-15.
 
 ### Recent public activity
 
-- 2026-12-13: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/dbc8f7b6d84d6c18d2da07907023cccb0abc30de...fd2a664d9755e9f76542c6d631f894fc5a704c2a).
-- 2026-12-13: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/a2391ead2785c06e2af067817260bd5f916863dd...dbc8f7b6d84d6c18d2da07907023cccb0abc30de).
-- 2026-12-12: Deleted branch `feat/review-points` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-14: Merged pull request [#22](https://github.com/webmcp-agents/webmcp-agents/pull/22) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-14: Opened pull request [#22](https://github.com/webmcp-agents/webmcp-agents/pull/22) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-14: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [name-based-authoring](https://github.com/rel-kit/relkit/compare/901aa125ae936ec8025f5ceb83fa7d8f9151a38c...33d9d71b1f989b83e3683af21aa60fee94492389).
+- 2026-12-14: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [name-based-authoring](https://github.com/rel-kit/relkit/compare/33d9d71b1f989b83e3683af21aa60fee94492389...dd3263839f1bf9ca68a083cf0e3cef32f9f2b837).
+- 2026-12-15: Merged pull request [#27](https://github.com/webmcp-agents/webmcp-agents/pull/27) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-15: Opened pull request [#27](https://github.com/webmcp-agents/webmcp-agents/pull/27) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-14: Created branch `name-based-authoring` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
