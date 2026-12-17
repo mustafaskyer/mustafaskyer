@@ -88,15 +88,15 @@ branch, fork, or private workspace.
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-16.
+Last synced from GitHub: 2026-12-17.
 
 ### Recent public activity
 
-- 2026-12-16: Labeled pull request [#269](https://github.com/rel-kit/relkit/pull/269) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-16: Opened pull request [#269](https://github.com/rel-kit/relkit/pull/269) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-15: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [fix/voice-error-codes](https://github.com/webmcp-agents/webmcp-agents/compare/347828bc9abe9aee6c3455edbac0427e0d28823d...8dca2ba6f9a6a204db65730e98b47cca808a82de).
-- 2026-12-14: Created branch `feat/restructure-api-core-client-server` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-14: Deleted branch `name-based-authoring` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-16: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [fast-start-and-build](https://github.com/rel-kit/relkit/compare/b1e6d844d248a842c7a8fbfd0af406b982421982...f0d2da3bf3ef83fadc945024baf8a423bb205887).
+- 2026-12-15: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [feat/restructure-api-core-client-server](https://github.com/webmcp-agents/webmcp-agents/compare/a3007ed89f7afeeb8f15ab0768561e0172fd0b12...e7ccb63951c00c47eaabca8fcfbe348eec405a7b).
+- 2026-12-15: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/4a6931a9e624acedd8018e73702ca26ee8193096...47c3aad75e401248c3e835aec2d816476926c146).
+- 2026-12-16: PullRequestReviewComment in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-16: Created branch `fast-start-and-build` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
