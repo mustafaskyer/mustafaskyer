@@ -7,7 +7,7 @@
 I build fast web and mobile applications, experiment with agentic software, and keep reaching for tools that make systems simpler, safer, and easier to evolve.
 
 <p>
-<!-- GITHUB-FOLLOWERS:START --><a href="https://github.com/mustafaskyer"><img alt="GitHub followers" src="https://img.shields.io/badge/Follow-80-007ec6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=555555"></a><!-- GITHUB-FOLLOWERS:END -->
+<!-- GITHUB-FOLLOWERS:START --><a href="https://github.com/mustafaskyer"><img alt="GitHub followers" src="https://img.shields.io/badge/Follow-79-007ec6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=555555"></a><!-- GITHUB-FOLLOWERS:END -->
 <a href="https://github.com/mustafaskyer"><img alt="Riyadh" src="https://img.shields.io/badge/Riyadh-Saudi%20Arabia-0A7F62?style=for-the-badge"></a>
 </p>
 
@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,164** |
-| Public commits | 713 |
-| Public pull requests opened | 143 |
+| GitHub-counted contributions | **4,170** |
+| Public commits | 715 |
+| Public pull requests opened | 147 |
 | Public pull request reviews | 1 |
 | Public issues opened | 18 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-17.
+Last synced from GitHub: 2026-12-18.
 
 ### Recent public activity
 
-- 2026-12-16: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [fast-start-and-build](https://github.com/rel-kit/relkit/compare/b1e6d844d248a842c7a8fbfd0af406b982421982...f0d2da3bf3ef83fadc945024baf8a423bb205887).
-- 2026-12-15: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [feat/restructure-api-core-client-server](https://github.com/webmcp-agents/webmcp-agents/compare/a3007ed89f7afeeb8f15ab0768561e0172fd0b12...e7ccb63951c00c47eaabca8fcfbe348eec405a7b).
-- 2026-12-15: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/4a6931a9e624acedd8018e73702ca26ee8193096...47c3aad75e401248c3e835aec2d816476926c146).
-- 2026-12-16: PullRequestReviewComment in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-16: Created branch `fast-start-and-build` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-17: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [fix/stable-voice](https://github.com/webmcp-agents/webmcp-agents/compare/ad2f4d2232c07c4ce9dff629ab9c9742dfb2de44...ae269bf906de66397a1251bda73628979ecccb4e).
+- 2026-12-17: Opened pull request [#274](https://github.com/rel-kit/relkit/pull/274) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-17: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/0e8b66661a07695d1e3124a3df2f4c4f78e65d6c...4cbf2b5e51f33f8c1fcc117426b9d06837adc84d).
+- 2026-12-17: Deleted branch `dependabot/npm_and_yarn/openspec/changes/archive/2026-10-18-refine-application-skills-and-generated-projects/evidence/final-guidance/case01/app/npm_and_yarn-ae474f1d72` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-17: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/2a459c6e533b6afae79f9ec7ecf064ad29e149a6...4aa49fdf616be2bc58eb85f6a50419b9c3871ac9).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
