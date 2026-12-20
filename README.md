@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,184** |
-| Public commits | 727 |
+| GitHub-counted contributions | **4,186** |
+| Public commits | 728 |
 | Public pull requests opened | 149 |
 | Public pull request reviews | 1 |
-| Public issues opened | 18 |
+| Public issues opened | 19 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-19.
+Last synced from GitHub: 2026-12-20.
 
 ### Recent public activity
 
-- 2026-12-18: Created branch `fix/cloudflare-build` in [webmcp-agents/storefront-demo](https://github.com/webmcp-agents/storefront-demo).
-- 2026-12-18: Deleted branch `release/v0.9.2` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-17: Created branch `fix/stable-voice` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-18: Merged pull request [#2](https://github.com/webmcp-agents/storefront-demo/pull/2) in [webmcp-agents/storefront-demo](https://github.com/webmcp-agents/storefront-demo).
-- 2026-12-18: Opened pull request [#2](https://github.com/webmcp-agents/storefront-demo/pull/2) in [webmcp-agents/storefront-demo](https://github.com/webmcp-agents/storefront-demo).
+- 2026-12-18: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-exported-services](https://github.com/rel-kit/relkit/compare/88f2739245a62d3116965b3974493cd743660eb0...18c316866d3391dd02e32c207910f2b7cc74bc61).
+- 2026-12-18: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-exported-services](https://github.com/rel-kit/relkit/compare/18c316866d3391dd02e32c207910f2b7cc74bc61...0b6884357c380f4d413b659e4841bc42f828608a).
+- 2026-12-18: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-exported-services](https://github.com/rel-kit/relkit/compare/a048c349f5c8a1ae0f31cd66e8e4011251350d7f...6c6aec7ab5cb8323746c8617256873b1a9184178).
+- 2026-12-17: Created branch `add-exported-services` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-18: Created branch `release/v0.9.2` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
