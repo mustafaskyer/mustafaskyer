@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,186** |
-| Public commits | 728 |
+| GitHub-counted contributions | **4,188** |
+| Public commits | 730 |
 | Public pull requests opened | 149 |
 | Public pull request reviews | 1 |
 | Public issues opened | 19 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-20.
+Last synced from GitHub: 2026-12-21.
 
 ### Recent public activity
 
+- 2026-12-19: Deleted branch `add-exported-services` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-18: Pushed to [webmcp-agents/storefront-demo](https://github.com/webmcp-agents/storefront-demo) on [chore/webmcp-agents-0.9](https://github.com/webmcp-agents/storefront-demo/compare/461ee1e1d6db48426a3c72fb352cbb5379c2943e...29e312f7ea0a6fbd99c0d47b752b1ed777c87ecc).
+- 2026-12-18: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/5cf2e52997e3414ab9760c8b2953fa797f7e4874...0e19662b5d7ae02a2902a981bba89c041db13cdd).
 - 2026-12-18: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-exported-services](https://github.com/rel-kit/relkit/compare/88f2739245a62d3116965b3974493cd743660eb0...18c316866d3391dd02e32c207910f2b7cc74bc61).
 - 2026-12-18: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-exported-services](https://github.com/rel-kit/relkit/compare/18c316866d3391dd02e32c207910f2b7cc74bc61...0b6884357c380f4d413b659e4841bc42f828608a).
-- 2026-12-18: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-exported-services](https://github.com/rel-kit/relkit/compare/a048c349f5c8a1ae0f31cd66e8e4011251350d7f...6c6aec7ab5cb8323746c8617256873b1a9184178).
-- 2026-12-17: Created branch `add-exported-services` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-18: Created branch `release/v0.9.2` in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
