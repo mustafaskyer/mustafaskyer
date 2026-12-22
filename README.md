@@ -88,15 +88,15 @@ branch, fork, or private workspace.
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-21.
+Last synced from GitHub: 2026-12-22.
 
 ### Recent public activity
 
+- 2026-12-20: Pushed to [webmcp-agents/storefront-demo](https://github.com/webmcp-agents/storefront-demo) on [main](https://github.com/webmcp-agents/storefront-demo/compare/dedc578d0eef702b0433c2c6242fd6366e4d86e4...3c2b99218c03ba017134712c7f0faf3925455e30).
+- 2026-12-19: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/f0f707b73eac9502b288ba22a319379178913411...d69dbb53d9378ecd6903d408e28bbbd98413c012).
 - 2026-12-19: Deleted branch `add-exported-services` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 - 2026-12-18: Pushed to [webmcp-agents/storefront-demo](https://github.com/webmcp-agents/storefront-demo) on [chore/webmcp-agents-0.9](https://github.com/webmcp-agents/storefront-demo/compare/461ee1e1d6db48426a3c72fb352cbb5379c2943e...29e312f7ea0a6fbd99c0d47b752b1ed777c87ecc).
 - 2026-12-18: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/5cf2e52997e3414ab9760c8b2953fa797f7e4874...0e19662b5d7ae02a2902a981bba89c041db13cdd).
-- 2026-12-18: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-exported-services](https://github.com/rel-kit/relkit/compare/88f2739245a62d3116965b3974493cd743660eb0...18c316866d3391dd02e32c207910f2b7cc74bc61).
-- 2026-12-18: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-exported-services](https://github.com/rel-kit/relkit/compare/18c316866d3391dd02e32c207910f2b7cc74bc61...0b6884357c380f4d413b659e4841bc42f828608a).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
