@@ -7,7 +7,7 @@
 I build fast web and mobile applications, experiment with agentic software, and keep reaching for tools that make systems simpler, safer, and easier to evolve.
 
 <p>
-<!-- GITHUB-FOLLOWERS:START --><a href="https://github.com/mustafaskyer"><img alt="GitHub followers" src="https://img.shields.io/badge/Follow-79-007ec6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=555555"></a><!-- GITHUB-FOLLOWERS:END -->
+<!-- GITHUB-FOLLOWERS:START --><a href="https://github.com/mustafaskyer"><img alt="GitHub followers" src="https://img.shields.io/badge/Follow-77-007ec6?style=for-the-badge&amp;logo=github&amp;logoColor=white&amp;labelColor=555555"></a><!-- GITHUB-FOLLOWERS:END -->
 <a href="https://github.com/mustafaskyer"><img alt="Riyadh" src="https://img.shields.io/badge/Riyadh-Saudi%20Arabia-0A7F62?style=for-the-badge"></a>
 </p>
 
@@ -88,15 +88,15 @@ branch, fork, or private workspace.
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-24.
+Last synced from GitHub: 2026-12-25.
 
 ### Recent public activity
 
+- 2026-12-24: Starred [anomalyco/blood](https://github.com/anomalyco/blood).
 - 2026-12-22: Pushed to [webmcp-agents/storefront-demo](https://github.com/webmcp-agents/storefront-demo) on [main](https://github.com/webmcp-agents/storefront-demo/compare/8f3ab90b4db634b6a180b49f8220454d901eceff...876cd17c67fa832ad3c0c56da5b5e9c4d1af4807).
 - 2026-12-22: Merged pull request [#30](https://github.com/webmcp-agents/webmcp-agents/pull/30) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 - 2026-12-22: Assigned pull request [#30](https://github.com/webmcp-agents/webmcp-agents/pull/30) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
 - 2026-12-22: Opened pull request [#30](https://github.com/webmcp-agents/webmcp-agents/pull/30) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-22: Starred [openai/jillclimb](https://github.com/openai/jillclimb).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
