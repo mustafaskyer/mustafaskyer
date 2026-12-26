@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,193** |
-| Public commits | 734 |
-| Public pull requests opened | 150 |
+| GitHub-counted contributions | **4,195** |
+| Public commits | 735 |
+| Public pull requests opened | 151 |
 | Public pull request reviews | 1 |
 | Public issues opened | 19 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-25.
+Last synced from GitHub: 2026-12-26.
 
 ### Recent public activity
 
-- 2026-12-24: Starred [anomalyco/blood](https://github.com/anomalyco/blood).
-- 2026-12-22: Pushed to [webmcp-agents/storefront-demo](https://github.com/webmcp-agents/storefront-demo) on [main](https://github.com/webmcp-agents/storefront-demo/compare/8f3ab90b4db634b6a180b49f8220454d901eceff...876cd17c67fa832ad3c0c56da5b5e9c4d1af4807).
-- 2026-12-22: Merged pull request [#30](https://github.com/webmcp-agents/webmcp-agents/pull/30) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-22: Assigned pull request [#30](https://github.com/webmcp-agents/webmcp-agents/pull/30) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
-- 2026-12-22: Opened pull request [#30](https://github.com/webmcp-agents/webmcp-agents/pull/30) in [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents).
+- 2026-12-25: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-notifications](https://github.com/rel-kit/relkit/compare/d32ed1f9fbd9b3d72477e2465928edc112138d23...d4f576d60de44b2a3dde55361ce2cfe15f032100).
+- 2026-12-25: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-notifications](https://github.com/rel-kit/relkit/compare/d4f576d60de44b2a3dde55361ce2cfe15f032100...ff0676847d08b13095ca5b0348aee7489532775a).
+- 2026-12-25: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/ae6057630df8244499666df21a3d88775ef9da4b...ba9dc9566afecb2ab90b03c17efb5435170f1e9e).
+- 2026-12-25: Merged pull request [#280](https://github.com/rel-kit/relkit/pull/280) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-25: Assigned pull request [#280](https://github.com/rel-kit/relkit/pull/280) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
