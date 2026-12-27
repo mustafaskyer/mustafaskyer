@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,195** |
-| Public commits | 735 |
-| Public pull requests opened | 151 |
-| Public pull request reviews | 1 |
+| GitHub-counted contributions | **4,206** |
+| Public commits | 741 |
+| Public pull requests opened | 155 |
+| Public pull request reviews | 2 |
 | Public issues opened | 19 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,196 |
 
-Last synced from GitHub: 2026-12-26.
+Last synced from GitHub: 2026-12-27.
 
 ### Recent public activity
 
-- 2026-12-25: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-notifications](https://github.com/rel-kit/relkit/compare/d32ed1f9fbd9b3d72477e2465928edc112138d23...d4f576d60de44b2a3dde55361ce2cfe15f032100).
-- 2026-12-25: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [add-notifications](https://github.com/rel-kit/relkit/compare/d4f576d60de44b2a3dde55361ce2cfe15f032100...ff0676847d08b13095ca5b0348aee7489532775a).
-- 2026-12-25: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/ae6057630df8244499666df21a3d88775ef9da4b...ba9dc9566afecb2ab90b03c17efb5435170f1e9e).
-- 2026-12-25: Merged pull request [#280](https://github.com/rel-kit/relkit/pull/280) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-25: Assigned pull request [#280](https://github.com/rel-kit/relkit/pull/280) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-26: Created branch `fix-notification-marks-test-race` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-26: Deleted branch `fix-notification-marks-test-race` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-26: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/ee523947549c8c46e7b7c293fac05d05dd8b3e0e...35f710d7ae25814f585dfd2b64eb26146c0e0072).
+- 2026-12-26: Created branch `task-declared-error-retry` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-25: Deleted branch `add-notifications` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
