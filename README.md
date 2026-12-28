@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,206** |
-| Public commits | 741 |
-| Public pull requests opened | 155 |
-| Public pull request reviews | 2 |
+| GitHub-counted contributions | **4,236** |
+| Public commits | 757 |
+| Public pull requests opened | 164 |
+| Public pull request reviews | 3 |
 | Public issues opened | 19 |
 | Public repositories created | 91 |
-| Restricted/private contributions | 3,196 |
+| Restricted/private contributions | 3,200 |
 
-Last synced from GitHub: 2026-12-27.
+Last synced from GitHub: 2026-12-28.
 
 ### Recent public activity
 
-- 2026-12-26: Created branch `fix-notification-marks-test-race` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-26: Deleted branch `fix-notification-marks-test-race` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-26: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/ee523947549c8c46e7b7c293fac05d05dd8b3e0e...35f710d7ae25814f585dfd2b64eb26146c0e0072).
-- 2026-12-26: Created branch `task-declared-error-retry` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-25: Deleted branch `add-notifications` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-27: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [chore/bun-1-4-5](https://github.com/rel-kit/relkit/compare/f468e1f02ad921c4cd62d763159af5f4004fbc65...b31bd5c3c8da752dd73b5381313e9a41a35fe08a).
+- 2026-12-27: Created [commented on #277](https://github.com/rel-kit/relkit/issues/277#issuecomment-8133216947) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-27: Closed issue [#277](https://github.com/rel-kit/relkit/issues/277) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-27: Merged pull request [#295](https://github.com/rel-kit/relkit/pull/295) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-26: Pushed to [webmcp-agents/webmcp-agents](https://github.com/webmcp-agents/webmcp-agents) on [main](https://github.com/webmcp-agents/webmcp-agents/compare/5606a4f200613b175d0a1a790894ea97694c6350...a194e458b46154625e3f3bf4c280e1c00840b2ff).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
