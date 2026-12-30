@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,299** |
-| Public commits | 790 |
-| Public pull requests opened | 176 |
-| Public pull request reviews | 3 |
-| Public issues opened | 37 |
+| GitHub-counted contributions | **4,369** |
+| Public commits | 817 |
+| Public pull requests opened | 188 |
+| Public pull request reviews | 5 |
+| Public issues opened | 66 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,200 |
 
-Last synced from GitHub: 2026-12-29.
+Last synced from GitHub: 2026-12-30.
 
 ### Recent public activity
 
-- 2026-12-27: Pushed to [rel-kit/specemit](https://github.com/rel-kit/specemit) on [main](https://github.com/rel-kit/specemit/compare/8f2223ff859c44b36ca4308163e38db6faf35248...2a23dd84b432b0c87a82ffbcfd9b3c1a5c3c6874).
-- 2026-12-27: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [dependabot/npm_and_yarn/openspec/changes/archive/2026-12-07-replace-drizzle-with-mikroorm/evidence/spike/npm_and_yarn-ace3b70636](https://github.com/rel-kit/relkit/compare/4eb1e86d640467fd3dd02f337db845080ed968eb...c715e976757ef1c7ecce83a74d86ecbc4eb90fd8).
-- 2026-12-27: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/2f7b038af66c6dbfcfc5d7b3c5e2bf3fef4ed2cc...d2eba9d4f12001327f8376ececc379de7307101d).
-- 2026-12-27: Created branch `fix/release-bun-version` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-28: Pushed to [rel-kit/specemit](https://github.com/rel-kit/specemit) on [main](https://github.com/rel-kit/specemit/compare/2a23dd84b432b0c87a82ffbcfd9b3c1a5c3c6874...c7e3b2f6eb3a250c167d5b24d91e2c493a00becc).
+- 2026-12-30: Merged pull request [#311](https://github.com/rel-kit/relkit/pull/311) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-30: Closed issue [#301](https://github.com/rel-kit/relkit/issues/301) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-30: PullRequestReviewComment in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-30: Commented [reviewed PR #311](https://github.com/rel-kit/relkit/pull/311#pullrequestreview-6554709094) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-30: PullRequestReviewComment in [rel-kit/relkit](https://github.com/rel-kit/relkit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
