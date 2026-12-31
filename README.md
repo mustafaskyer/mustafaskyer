@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,369** |
-| Public commits | 817 |
-| Public pull requests opened | 188 |
+| GitHub-counted contributions | **4,377** |
+| Public commits | 822 |
+| Public pull requests opened | 190 |
 | Public pull request reviews | 5 |
-| Public issues opened | 66 |
+| Public issues opened | 67 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,200 |
 
-Last synced from GitHub: 2026-12-30.
+Last synced from GitHub: 2026-12-31.
 
 ### Recent public activity
 
-- 2026-12-30: Merged pull request [#311](https://github.com/rel-kit/relkit/pull/311) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-30: Closed issue [#301](https://github.com/rel-kit/relkit/issues/301) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-30: PullRequestReviewComment in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-30: Commented [reviewed PR #311](https://github.com/rel-kit/relkit/pull/311#pullrequestreview-6554709094) in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-30: PullRequestReviewComment in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-29: Created branch `test/real-world-step-limit` in [rel-kit/specemit](https://github.com/rel-kit/specemit).
+- 2026-12-30: Deleted branch `one-cli-error-format` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
+- 2026-12-30: Merged pull request [#74](https://github.com/rel-kit/specemit/pull/74) in [rel-kit/specemit](https://github.com/rel-kit/specemit).
+- 2026-12-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [one-cli-error-format](https://github.com/rel-kit/relkit/compare/0b1d2f7b4ed132724a497af3a29d8bc83a2ea7ab...e64cd300ba9801c5d76361da9f55c5bca55a234e).
+- 2026-12-30: Assigned pull request [#74](https://github.com/rel-kit/specemit/pull/74) in [rel-kit/specemit](https://github.com/rel-kit/specemit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
