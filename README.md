@@ -80,23 +80,23 @@ branch, fork, or private workspace.
 <!-- GITHUB-ACTIVITY:START -->
 | GitHub contribution metric | Count |
 | --- | ---: |
-| GitHub-counted contributions | **4,377** |
-| Public commits | 822 |
+| GitHub-counted contributions | **4,378** |
+| Public commits | 823 |
 | Public pull requests opened | 190 |
 | Public pull request reviews | 5 |
 | Public issues opened | 67 |
 | Public repositories created | 91 |
 | Restricted/private contributions | 3,200 |
 
-Last synced from GitHub: 2026-12-31.
+Last synced from GitHub: 2027-01-01.
 
 ### Recent public activity
 
-- 2026-12-29: Created branch `test/real-world-step-limit` in [rel-kit/specemit](https://github.com/rel-kit/specemit).
-- 2026-12-30: Deleted branch `one-cli-error-format` in [rel-kit/relkit](https://github.com/rel-kit/relkit).
-- 2026-12-30: Merged pull request [#74](https://github.com/rel-kit/specemit/pull/74) in [rel-kit/specemit](https://github.com/rel-kit/specemit).
-- 2026-12-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [one-cli-error-format](https://github.com/rel-kit/relkit/compare/0b1d2f7b4ed132724a497af3a29d8bc83a2ea7ab...e64cd300ba9801c5d76361da9f55c5bca55a234e).
-- 2026-12-30: Assigned pull request [#74](https://github.com/rel-kit/specemit/pull/74) in [rel-kit/specemit](https://github.com/rel-kit/specemit).
+- 2026-12-30: Pushed to [rel-kit/specemit](https://github.com/rel-kit/specemit) on [main](https://github.com/rel-kit/specemit/compare/364e1feac699ad0b1255b7b8e4fcd08f6905dd3e...d84e557d299b693be69188133aec2f4fb95371c1).
+- 2026-12-30: Created branch `claude/fix-json-compiler-logs-stderr-0d1ce2` in [rel-kit/specemit](https://github.com/rel-kit/specemit).
+- 2026-12-30: Pushed to [rel-kit/specemit](https://github.com/rel-kit/specemit) on [main](https://github.com/rel-kit/specemit/compare/35bfa7feab6393433e6d5da72678deab9e97735d...e101b1ab58f245134c5cb6750e078bb6be5e6497).
+- 2026-12-30: Pushed to [rel-kit/relkit](https://github.com/rel-kit/relkit) on [main](https://github.com/rel-kit/relkit/compare/b7bebf22e3cc85e06df18e34b66e17b0e000313e...49235c2fe60f0e9337fed355dc64120dfecfabce).
+- 2026-12-30: Created branch `claude/youthful-tereshkova-cb8bf8` in [rel-kit/specemit](https://github.com/rel-kit/specemit).
 <!-- GITHUB-ACTIVITY:END -->
 
 GitHub exposes restricted/private contributions as a total, not as a commits vs
